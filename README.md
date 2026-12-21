@@ -57,5 +57,4 @@ ggplot畫圖
 ## 作業系統及 R/Python 版本
 "R version 4.6.1 (2026-06-24 ucrt)"
 
-## 資料來源
 
