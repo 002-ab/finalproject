@@ -65,7 +65,6 @@ start_game()
 玩家： 1 
 性別： 男 
 出生縣市： 桃園市 
-============================================
 
 `geom_line()`: Each group consists of only one observation.
 ℹ Do you need to adjust the group aesthetic?
